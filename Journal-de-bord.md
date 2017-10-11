@@ -22,4 +22,4 @@
   * commit des modifications sur son dépôt personnel via les commandes présentées dans la [[FAQ]].
 * Présentation et configuration des GitHub pages sur les dépôts de chacun.
 
-**Pour la fois prochaine :** Refaire une passe sur le fonctionnement de l'ensemble et produire un peu plus de HTML basique. Idéalement, voir comment faire une PR sur le site de Code Académie et mettre à jour son dépôt local forké avec les modifications upstream.
+**Pour la fois prochaine :** Refaire une passe sur le fonctionnement de l'ensemble et produire un peu plus de HTML basique. Idéalement, voir comment faire une PR sur le site de Code Académie et mettre à jour son dépôt local forké avec les modifications upstream. Amender et enrichir la trame du site Web.
