@@ -4,7 +4,7 @@ L'objectif est d'apprendre à décrire l'organisation d'une page :
 
 Voici l'apparence que doit avoir la page : une entète avec le titre du site, un menu sur le côté et des articles :
 
-![Exercice 1](https://github.com/code-academie/website/blob/master/Exercice1.svg?sanitize=true)
+![Exercice 1](https://github.com/code-academie/website/blob/master/Exercice1.svg)
 
 Pour commencer, vous pouvez vous aider des pages suivantes : 
 - [Exemple de fichier html et css pour débuter](https://www.w3schools.com/html/html_css.asp)
