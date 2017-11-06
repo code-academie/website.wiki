@@ -1,4 +1,5 @@
 *Intervenant :* David
+
 L'objectif est d'apprendre à décrire l'organisation d'une page : 
 - un contenu structuré : fichier index.html avec des balises HTML 5 (header, body, nav, etc) 
 - et une apparence : un fichier styles.css contenant les styles CSS de cette page
