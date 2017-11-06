@@ -1,5 +1,3 @@
-# Mardi 10 octobre 2017
-
 **Contenu du cours :** Présenter et fournir les éléments nécessaires pour pouvoir travailler sur du contenu Web tel qu'on le fait généralement : VCS pour le suivi des révisions, IDE pour le build (développement et tests manuels) & run du contenu statique produit (hébergement).
 
 * Présentation des différents projets envisagés :
