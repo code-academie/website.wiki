@@ -7,3 +7,4 @@ Journal de bord :
 - [[19-octobre-2017]]
 - [[23-octobre-2017]]
 - [[30-octobre-2017]]
+- [[20-novembre-2017]]
