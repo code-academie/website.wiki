@@ -8,7 +8,7 @@
   * présentation du principe de « cascade » (cf. [documentation MDN (multilingue)](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade) pour la doc de référence et [CSS faciles](http://www.css-faciles.com/heritage-cascade.php) pour une doc plus vulgarisée) : permet de comprendre quelle déclaration de style va prendre le pas sur  une autre,
   * présentation rapide de la notion d'héritage de style entre balises et différence entre styles hérités et non hérités,
   * mise en œuvre du principe de cascade via l'écriture de style via feuille de style externe, locale et *inline*,
-  * présentation du principe de spécificité des sélecteurs (cf. [documentation de Mozilla](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Cascade_and_inheritance),
+  * présentation du principe de spécificité des sélecteurs (cf. [documentation de Mozilla](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Cascade_and_inheritance)),
   * présentation des règles de style par défaut des navigateur et du principe de _reset CSS_ (cf. [genèse du principe par Eric Meyer](http://meyerweb.com/eric/tools/css/reset/)).
 
 **Pour la fois prochaine :**
