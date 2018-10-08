@@ -6,6 +6,7 @@ Cours d'HTML/CSS :
 - [[HTML CSS partie 1 : Mise en place de l'environnement de travail]]
 - [[HTML CSS partie 2 : Premiers pas]]
 - [[HTML CSS partie 3 : Faire son premier site]]
+- [[HTML CSS partie 4 : Approfondir le CSS]]
 
 Journal de bord :
 - [[10-octobre-2017]]
