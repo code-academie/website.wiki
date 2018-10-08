@@ -2,6 +2,9 @@ Bienvenue sur le wiki de la Code Académie. À défaut d'avoir pour l'instant le
 
 Sur le menu à gauche, vous verrez les liens vers les différentes pages du Wiki dont la [[FAQ]] et le récapitulatif de ce qui a été réalisé pour chaque date.
 
+Cours d'HTML/CSS : 
+- [[HTML CSS partie 1 : Mise en place de l'environnement de travail]]
+
 Journal de bord :
 - [[10-octobre-2017]]
 - [[19-octobre-2017]]
