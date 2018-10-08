@@ -4,6 +4,7 @@ Sur le menu à gauche, vous verrez les liens vers les différentes pages du Wiki
 
 Cours d'HTML/CSS : 
 - [[HTML CSS partie 1 : Mise en place de l'environnement de travail]]
+- [[HTML CSS partie 2 : Découverte des balises HTML]]
 
 Journal de bord :
 - [[10-octobre-2017]]
