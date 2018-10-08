@@ -5,6 +5,7 @@ Sur le menu à gauche, vous verrez les liens vers les différentes pages du Wiki
 Cours d'HTML/CSS : 
 - [[HTML CSS partie 1 : Mise en place de l'environnement de travail]]
 - [[HTML CSS partie 2 : Premiers pas]]
+- [[HTML CSS partie 3 : Faire son premier site]]
 
 Journal de bord :
 - [[10-octobre-2017]]
