@@ -1,4 +1,4 @@
-# Découverte des formulaires HTML couplés avec la mise en forme CSS.
+**Découverte des formulaires HTML couplés avec la mise en forme CSS.**
 
 * Présentation de https://requestb.in/ pour capter et restituer les soumissions de formulaires (et de requêtes de manière plus générale),
 * Présentation des quelques notions concernant les formulaires vues la fois précédente,
