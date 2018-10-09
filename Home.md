@@ -1,8 +1,8 @@
-Bienvenue sur le wiki de la Code Académie. À défaut d'avoir pour l'instant le site Web que nous avons l'ambition de construire, ce wiki répertoriera les différents sujets abordés pendant les sessions.
+Bienvenue sur le wiki de la Code Académie. 
 
-Sur le menu à gauche, vous verrez les liens vers les différentes pages du Wiki dont la [[FAQ]] et le récapitulatif de ce qui a été réalisé pour chaque date.
+Ce wiki répertorie les différents sujets abordés pendant les sessions.
 
-Cours d'HTML/CSS : 
+## Cours d'HTML/CSS
 - [[HTML CSS partie 1 : Mise en place de l'environnement de travail]]
 - [[HTML CSS partie 2 : Premiers pas]]
 - [[HTML CSS partie 3 : Faire son premier site]]
@@ -11,7 +11,9 @@ Cours d'HTML/CSS :
 - [[HTML CSS partie 6 : Flexbox et Grid]]
 - [[HTML CSS partie 7 : Les formulaires]]
 
-Journal de bord :
+## Cours Javascript
+
+## Journal de bord :
 - [[10-octobre-2017]]
 - [[19-octobre-2017]]
 - [[23-octobre-2017]]
