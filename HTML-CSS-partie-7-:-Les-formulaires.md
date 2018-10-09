@@ -7,7 +7,3 @@
 **Ressources utiles :**
 
 * Exemple de code : https://gist.github.com/stephanedaviet/b4db6ecc667acb4dce737468ee44f4fb.
-
-**Pour la fois prochaine :**
-
-* Mettre en forme un formulaire conformément à l'exemple qui va être fourni.
