@@ -9,6 +9,7 @@ Cours d'HTML/CSS :
 - [[HTML CSS partie 4 : Les sélecteurs CSS]]
 - [[HTML CSS partie 5 : Positionnement CSS]]
 - [[HTML CSS partie 6 : Flexbox et Grid]]
+- [[HTML CSS partie 7 : Les formulaires]]
 
 Journal de bord :
 - [[10-octobre-2017]]
