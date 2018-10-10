@@ -15,6 +15,8 @@ Ce wiki répertorie les différents sujets abordés pendant les sessions.
 
 - [[Javascript partie 1 : Présentation]]
 - [[Javascript partie 2 : Les variables]]
+- [[Javascript partie 3 : Les opérateurs]]
+
 
 ## Journal de bord :
 - [[10-octobre-2017]]
