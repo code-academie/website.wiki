@@ -4,9 +4,6 @@
 * Différents types existants en JavaScript,
 * Différence entre `var` et `const`,
 * Valeurs spéciales (`undefined`, `null`, `NaN`),
-* Opérateurs arithmétiques, de concaténation de chaîne et logiques,
-* Égalité stricte `===` et lâche `==` (et inégalités associées),
-* Coercion de type.
 
 Code étudié pendant le cours :
 
