@@ -1,11 +1,11 @@
-* Opérateurs arithmétiques, de concaténation de chaîne et logiques,
-* Égalité stricte `===` et lâche `==` (et inégalités associées),
-* Coercion de type.
-
+* Opérateurs arithmétiques
+* Opérateurs de comparaison
+* Opérateurs de concaténation de chaîne 
+* Opérateurs de logique
+** Égalité stricte `===` et lâche `==` (et inégalités associées),
 * Opérateurs combinés (notation simplifiée),
-* Opérateur de concaténation,
+* Coercion de type.
 * Présentation du JSON et de la différence avec XML,
-* Opérateurs de comparaison,
 
 ```JavaScript
 var x = 3;
