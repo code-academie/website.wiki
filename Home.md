@@ -13,6 +13,8 @@ Ce wiki répertorie les différents sujets abordés pendant les sessions.
 
 ## Cours Javascript
 
+- [[Javascript partie 1 : Présentation]]
+
 ## Journal de bord :
 - [[10-octobre-2017]]
 - [[19-octobre-2017]]
