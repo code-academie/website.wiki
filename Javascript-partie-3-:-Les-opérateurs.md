@@ -1,3 +1,6 @@
+* Opérateurs arithmétiques, de concaténation de chaîne et logiques,
+* Égalité stricte `===` et lâche `==` (et inégalités associées),
+* Coercion de type.
 
 * Opérateurs combinés (notation simplifiée),
 * Opérateur de concaténation,
