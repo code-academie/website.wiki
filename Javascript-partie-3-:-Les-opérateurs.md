@@ -1,8 +1,8 @@
 * Opérateurs arithmétiques
 * Opérateurs de comparaison
+   * Égalité stricte `===` et lâche `==` (et inégalités associées),
 * Opérateurs de concaténation de chaîne 
 * Opérateurs de logique
-   * Égalité stricte `===` et lâche `==` (et inégalités associées),
 * Opérateurs combinés (notation simplifiée),
 * Coercion de type.
 * Présentation du JSON et de la différence avec XML,
