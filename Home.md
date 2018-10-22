@@ -19,6 +19,11 @@ Ce wiki répertorie les différents sujets abordés pendant les sessions.
 - [[Javascript partie 4 : Les conditions]]
 - [[Javascript partie 5 : Les boucles]]
 
+## Développement d'une application
+
+- [[Développement partie 1 : créer des personas]]
+- [[Développement partie 2 : TODO]]
+
 ## Journal de bord :
 - [[10-octobre-2017]]
 - [[19-octobre-2017]]
