@@ -22,7 +22,7 @@ Ce wiki répertorie les différents sujets abordés pendant les sessions.
 ## Développement d'une application
 
 - [[Développement partie 1 : créer des personas]]
-- [[Développement partie 2 : TODO]]
+- [[Développement partie 2 : faire ses maquettes d'IHM]]
 
 ## Journal de bord :
 - [[10-octobre-2017]]
