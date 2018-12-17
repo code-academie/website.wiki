@@ -1,7 +1,11 @@
-# Grid
+# Grid Layout
 
-Passons maintenant
+Passons maintenant a une autre bibliothèque de positionnement CSS.
+Voici un petit jeu pour découvrir : http://cssgridgarden.com/#fr
+
+Reprenez votre page Internet et repensez là en Grid.
+
+Pour aller plus loin : 
 * https://css-tricks.com/snippets/css/complete-guide-grid/
 
-Exemple : http://cssgridgarden.com/#fr
 
