@@ -9,8 +9,8 @@
 
 Créer une nouvelle page "Formulaire" dans laquelle vous demandez le prénom d'une personne. Faites un lien vers cette page dans le menu de la page index pour y accéder.
 
-Essayer de relooker votre formulaire pour qu'il ressemble à ceci :+1: 
-[Exercice 2](Exercice2.png)
+Essayer de relooker votre formulaire pour qu'il ressemble à ceci :
+[Exercice 2](https://github.com/code-academie/website/blob/master/Exercice2.png)
 
 
 ***
