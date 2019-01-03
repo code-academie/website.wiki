@@ -1,8 +1,14 @@
+
+
 **Découverte des formulaires HTML couplés avec la mise en forme CSS.**
 
 * Présentation de https://requestb.in/ pour capter et restituer les soumissions de formulaires (et de requêtes de manière plus générale),
 * Présentation des quelques notions concernant les formulaires vues la fois précédente,
 * Présentation de notions avancées de CSS : sélecteurs d'attributs, spécificités des sélecteurs, etc.
+
+
+Créer une nouvelle page "Formulaire" dans laquelle vous demandez le prénom d'une personne. Faites un lien vers cette page dans le menu de la page index pour y accéder.
+
 
 **Ressources utiles :**
 
