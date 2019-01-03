@@ -10,7 +10,8 @@ Ce wiki répertorie les différents sujets abordés pendant les sessions.
 - [[HTML CSS partie 5 : Positionnement CSS]]
 - [[HTML CSS partie 6 : Flexbox]]
 - [[HTML CSS partie 7 : Grid]]
-- [[HTML CSS partie 8 : Les formulaires]]
+- [[HTML CSS partie 8 : Les liens]]
+- [[HTML CSS partie 9 : Les formulaires]]
 
 ## Cours Javascript
 
