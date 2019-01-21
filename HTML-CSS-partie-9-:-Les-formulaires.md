@@ -3,7 +3,7 @@
 **Découverte des formulaires HTML couplés avec la mise en forme CSS.**
 
 * Présentation de https://requestb.in/ pour capter et restituer les soumissions de formulaires (et de requêtes de manière plus générale),
-* Présentation des quelques notions concernant les formulaires vues la fois précédente,
+* Présentation des quelques notions concernant les formulaires vues la fois précédente : https://openclassrooms.com/fr/courses/1603881-apprenez-a-creer-votre-site-web-avec-html5-et-css3/1607171-creez-des-formulaires
 * Présentation de notions avancées de CSS : sélecteurs d'attributs, spécificités des sélecteurs, etc.
 
 
