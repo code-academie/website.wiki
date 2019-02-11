@@ -12,4 +12,5 @@ https://repl.it/
 
 Faire sign up et choisir le logo Github pour vous connecter avec votre compte.
 
-Choisir le langage Javascript.
+Choisir le langage Javascript et taper : 
+`console.log("bonjour")`
