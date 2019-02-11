@@ -20,6 +20,7 @@ Ce wiki répertorie les différents sujets abordés pendant les sessions.
 - [[Javascript partie 3 : Les opérateurs]]
 - [[Javascript partie 4 : Les conditions]]
 - [[Javascript partie 5 : Les boucles]]
+- [[Javascript partie 6 : Allons plus loin]]
 
 ## Développement d'une application
 
