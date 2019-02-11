@@ -1,9 +1,12 @@
 
-* Concept de variable,
-* Différence entre langage typé dynamiquement et statiquement,
-* Différents types existants en JavaScript,
-* Différence entre `var` et `const`,
-* Valeurs spéciales (`undefined`, `null`, `NaN`),
+* Concept de variable
+* Différence entre langage typé dynamiquement et statiquement
+* Différents types primitifs en JavaScript :
+   * Number : entiers, réels
+   * Boolean : booléens
+   * String : chaines de caractère
+   * Valeurs spéciales (`undefined`, `null`, `NaN`, `Infinity`)
+* Différence entre `var` et `const`
 
 Code étudié pendant le cours :
 
