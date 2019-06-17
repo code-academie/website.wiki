@@ -6,7 +6,15 @@ Améliorer le code pour rechercher une sous-chaine de caractères en étant inse
 https://gist.github.com/davidFR/9c34572ed60aefc936b3b4c842a16617
 
 Exercice 2 :
-Améliorer le code pour rechercher avec un token un caractère joker : a*cot doit trouver abricot
+Améliorer le code pour rechercher via une regexp
+Correction : https://gist.github.com/davidFR/f9e2600173ab943099012f1c7d17aae6
+Quelques exemples d'expressions régulières :
+* ^A : commence par un a
+* cot$ : fini par cot
+* ^A.*cot$ : commence par a et fini par cot 
+* [aeiouy]{2} : contient deux voyelles consécutives
+* .{3,5} : mot de 3 à 5 lettres
+* [A-Za-z]* : mot constitué de lettres sans accents
 
 Référence expressions régulières :
 - Un testeur sympa : https://regex101.com/
