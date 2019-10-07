@@ -25,9 +25,9 @@ Ce wiki répertorie les différents sujets abordés pendant les sessions.
 
 ## Développement d'une application
 
-- [[Développement partie 1 : créer des personas]]
-- [[Développement partie 2 : maquetter des IHM]]
-- [[Développement partie 3 : TODO]]
+Voir le wiki [saisie-kilometriques](https://github.com/code-academie/saisie-frais-kilometriques/wiki)
+
+==============================================================================
 
 ## Journal de bord :
 - [[10-octobre-2017]]
