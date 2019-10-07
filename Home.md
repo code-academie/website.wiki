@@ -27,7 +27,7 @@ Ce wiki répertorie les différents sujets abordés pendant les sessions.
 
 Voir le wiki [saisie-kilometriques](https://github.com/code-academie/saisie-frais-kilometriques/wiki)
 
-==============================================================================
+============================================================
 
 ## Journal de bord :
 - [[10-octobre-2017]]
